@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+sessions/
+*.pcap
+*.pcapng
+*.npz
+*.npz.lock
+inbound_baseline.local.json
